@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+data/
+cache/
+smoke_out/
+*.zip
+.ipynb_checkpoints/
+journey/
+features/*.npy
+*.pt
+*.pdf
+*.docx
+my_pet.*
