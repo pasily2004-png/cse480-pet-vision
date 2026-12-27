@@ -87,6 +87,8 @@ function fill(){
   let x=img?`<img src="${img.img}" alt="${esc(img.cap)}">`:'';
   const vote=f===P+'knn.py'&&t.out.map(i=>i.text||'').join(' ').match(/VOTE RESULT:\s*(.+)/);
   if(vote)x+=`<span class="res">Answer: ${esc(vote[1].trim())}</span>`;
+  const best=f===D+'classify.py'&&t.out.map(i=>i.text||'').join('\n').match(/convnext_tiny \(after search\)\s+(.+?)\s+([\d.]+%)/);
+  if(best)x+=`<span class="res">Answer: ${esc(best[1])} (${best[2]} sure)</span>`;
   if(t.status==='needs')x+='<span class="warn">Not run yet: needs Colab</span>';
   box.innerHTML=x;box.style.display='contents'});
  const all=f=>T.files[f]?T.files[f].out.map(i=>i.text||'').join('\n'):'';
@@ -94,7 +96,7 @@ function fill(){
  $('hero').innerHTML=`<img src="${T.photo}" alt="the photo being tested"><div><small>Your photo</small></div>`
   +(near?`<div><small>Milestone 1 (nearest neighbours) says</small><strong>${esc(near[1].trim())}</strong></div>`:'')
   +(net?`<div><small>Milestone 2 (best tuned network) says</small><strong>${esc(net[1])}</strong><small>${net[2]} sure</small></div>`:'')}
-const s=document.createElement('script');s.src='data.js?v=02028474';
+const s=document.createElement('script');s.src='data.js?v=bf67d7b7';
 s.onload=()=>{F=window.PAGE.F;T=window.PAGE.T;fill()};
 s.onerror=()=>{$('hero').textContent='Could not load. Refresh the page.'};document.body.appendChild(s);
 })();
