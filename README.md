@@ -38,6 +38,7 @@ synthetic set to check that the code works; its numbers mean nothing.
     src/petvision/features/   colour, LBP, GLCM, HOG, pretrained features, visual words
     src/petvision/deep/       classifiers, U-Net, Mask R-CNN
     scripts/  tests/  notebooks/  report/
+    results/                  result tables from the full run
     docs/flowchart.html       zoomable map of the code (download and open in a browser)
 
 The dataset, saved features and trained models are not stored here because of their size.

@@ -1,0 +1,13 @@
+family,settings,features,VAL_acc_1NN
+colour,"{'rgb_bins': 16, 'hue_bins': 18}",90,0.12092391304347826
+colour,"{'rgb_bins': 8, 'hue_bins': 12}",60,0.11548913043478261
+colour,"{'rgb_bins': 32, 'hue_bins': 36}",156,0.11684782608695653
+lbp,"{'lbp_radius': 1, 'lbp_points': 8, 'lbp_grid': 4}",1003,0.14402173913043478
+lbp,"{'lbp_radius': 2, 'lbp_points': 8, 'lbp_grid': 4}",1003,0.1480978260869565
+lbp,"{'lbp_radius': 1, 'lbp_points': 8, 'lbp_grid': 2}",295,0.14402173913043478
+glcm,"{'glcm_distances': (1, 3), 'glcm_levels': 32}",40,0.08288043478260869
+glcm,"{'glcm_distances': (1, 2, 4), 'glcm_levels': 32}",60,0.07472826086956522
+glcm,"{'glcm_distances': (1, 3), 'glcm_levels': 16}",40,0.07472826086956522
+hog,"{'hog_cells': 8, 'hog_block': 2, 'hog_bins': 9}",1764,0.07744565217391304
+hog,"{'hog_cells': 4, 'hog_block': 2, 'hog_bins': 9}",324,0.08831521739130435
+hog,"{'hog_cells': 8, 'hog_block': 2, 'hog_bins': 12}",2352,0.08288043478260869

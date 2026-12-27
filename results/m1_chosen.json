@@ -1,0 +1,47 @@
+{
+  "knn": {
+    "colour": [
+      5,
+      "euclidean"
+    ],
+    "lbp": [
+      3,
+      "cosine"
+    ],
+    "glcm": [
+      3,
+      "cosine"
+    ],
+    "hog": [
+      5,
+      "cosine"
+    ],
+    "hogpool": [
+      5,
+      "cosine"
+    ],
+    "handcrafted": [
+      3,
+      "cosine"
+    ],
+    "backbone": [
+      5,
+      "cosine"
+    ],
+    "bovw": [
+      15,
+      "cosine"
+    ],
+    "ALL": [
+      15,
+      "cosine"
+    ]
+  },
+  "mrmr": {
+    "package": "mrmr_selection",
+    "version": "0.2.8",
+    "relevance": "ANOVA F statistic between feature and breed label",
+    "redundancy": "mean absolute Pearson correlation with already selected features",
+    "combination": "ratio (quotient): relevance / redundancy"
+  }
+}

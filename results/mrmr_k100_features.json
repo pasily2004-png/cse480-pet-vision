@@ -1,0 +1,1102 @@
+[
+  {
+    "index": 1746,
+    "name": "deit_cls_145",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1675,
+    "name": "deit_cls_74",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1900,
+    "name": "deit_cls_299",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1827,
+    "name": "deit_cls_226",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1641,
+    "name": "deit_cls_40",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1944,
+    "name": "deit_cls_343",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1667,
+    "name": "deit_cls_66",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1968,
+    "name": "deit_cls_367",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1647,
+    "name": "deit_cls_46",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1855,
+    "name": "deit_cls_254",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1727,
+    "name": "deit_cls_126",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1928,
+    "name": "deit_cls_327",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1672,
+    "name": "deit_cls_71",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1864,
+    "name": "deit_cls_263",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1759,
+    "name": "deit_cls_158",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1679,
+    "name": "deit_cls_78",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1610,
+    "name": "deit_cls_9",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1772,
+    "name": "deit_cls_171",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1704,
+    "name": "deit_cls_103",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1725,
+    "name": "deit_cls_124",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1787,
+    "name": "deit_cls_186",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1707,
+    "name": "deit_cls_106",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1887,
+    "name": "deit_cls_286",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1820,
+    "name": "deit_cls_219",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1940,
+    "name": "deit_cls_339",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1666,
+    "name": "deit_cls_65",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1773,
+    "name": "deit_cls_172",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1868,
+    "name": "deit_cls_267",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1753,
+    "name": "deit_cls_152",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1623,
+    "name": "deit_cls_22",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1971,
+    "name": "deit_cls_370",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1695,
+    "name": "deit_cls_94",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1779,
+    "name": "deit_cls_178",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1856,
+    "name": "deit_cls_255",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1935,
+    "name": "deit_cls_334",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1782,
+    "name": "deit_cls_181",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1635,
+    "name": "deit_cls_34",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1705,
+    "name": "deit_cls_104",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1784,
+    "name": "deit_cls_183",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1870,
+    "name": "deit_cls_269",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1729,
+    "name": "deit_cls_128",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1911,
+    "name": "deit_cls_310",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1738,
+    "name": "deit_cls_137",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1657,
+    "name": "deit_cls_56",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1805,
+    "name": "deit_cls_204",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1716,
+    "name": "deit_cls_115",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1644,
+    "name": "deit_cls_43",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1651,
+    "name": "deit_cls_50",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1791,
+    "name": "deit_cls_190",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1735,
+    "name": "deit_cls_134",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1877,
+    "name": "deit_cls_276",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1832,
+    "name": "deit_cls_231",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1776,
+    "name": "deit_cls_175",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1736,
+    "name": "deit_cls_135",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1723,
+    "name": "deit_cls_122",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1885,
+    "name": "deit_cls_284",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1616,
+    "name": "deit_cls_15",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1700,
+    "name": "deit_cls_99",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1741,
+    "name": "deit_cls_140",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1904,
+    "name": "deit_cls_303",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1724,
+    "name": "deit_cls_123",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1617,
+    "name": "deit_cls_16",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1813,
+    "name": "deit_cls_212",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1764,
+    "name": "deit_cls_163",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1958,
+    "name": "deit_cls_357",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1823,
+    "name": "deit_cls_222",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1800,
+    "name": "deit_cls_199",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1755,
+    "name": "deit_cls_154",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1889,
+    "name": "deit_cls_288",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1710,
+    "name": "deit_cls_109",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1790,
+    "name": "deit_cls_189",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1806,
+    "name": "deit_cls_205",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1743,
+    "name": "deit_cls_142",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1669,
+    "name": "deit_cls_68",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1865,
+    "name": "deit_cls_264",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1803,
+    "name": "deit_cls_202",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1731,
+    "name": "deit_cls_130",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1664,
+    "name": "deit_cls_63",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1846,
+    "name": "deit_cls_245",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1752,
+    "name": "deit_cls_151",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1642,
+    "name": "deit_cls_41",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1717,
+    "name": "deit_cls_116",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1956,
+    "name": "deit_cls_355",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1663,
+    "name": "deit_cls_62",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1961,
+    "name": "deit_cls_360",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1950,
+    "name": "deit_cls_349",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1841,
+    "name": "deit_cls_240",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1676,
+    "name": "deit_cls_75",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1665,
+    "name": "deit_cls_64",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1780,
+    "name": "deit_cls_179",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1969,
+    "name": "deit_cls_368",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1730,
+    "name": "deit_cls_129",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1671,
+    "name": "deit_cls_70",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1901,
+    "name": "deit_cls_300",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1842,
+    "name": "deit_cls_241",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1678,
+    "name": "deit_cls_77",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1831,
+    "name": "deit_cls_230",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1750,
+    "name": "deit_cls_149",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1689,
+    "name": "deit_cls_88",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  },
+  {
+    "index": 1761,
+    "name": "deit_cls_160",
+    "method": "backbone",
+    "computed": "class token of frozen deit_small_patch16_224.fb_in1k",
+    "preprocessing": "resize, ImageNet mean/std normalisation",
+    "resolution": [
+      224,
+      224
+    ]
+  }
+]
