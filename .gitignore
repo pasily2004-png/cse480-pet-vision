@@ -8,6 +8,4 @@ smoke_out/
 journey/
 features/*.npy
 *.pt
-*.pdf
 *.docx
-my_pet.*

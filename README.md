@@ -8,6 +8,13 @@ Ain Shams University, Faculty of Engineering, Fall 2026. Dataset: Oxford-IIIT Pe
 - **Milestone 2:** ResNet-50, Swin-Tiny and ConvNeXt-Tiny breed classifiers with a random search,
   U-Net semantic segmentation and Mask R-CNN instance segmentation.
 
+**[Open the interactive page](https://pasily2004-png.github.io/cse480-pet-vision/):** the code as a flowchart, with one photo's input and output at each file.
+Reports: [Milestone 1](report/CSE480_Milestone1_2100914.pdf), [Milestone 2](report/CSE480_Milestone2_2100914.pdf).
+
+## Update the page with another photo
+1. Replace `my_pet.jpg` in this repository.
+2. Run [notebooks/photo_journey.ipynb](https://colab.research.google.com/github/pasily2004-png/cse480-pet-vision/blob/main/notebooks/photo_journey.ipynb) on Colab.
+
 ## Results (seed 42; 2944 train, 736 validation, 3669 test images)
 
 | Model | Validation | Test |
