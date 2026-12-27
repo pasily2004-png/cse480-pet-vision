@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSE480: the journey of one photo</title>
+<style>
+/*CODE_CSS*/
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Segoe UI",Arial,sans-serif;background:#f6f5f1;color:#1c1c1c;line-height:1.45}
+[hidden]{display:none!important}
+header.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e2e0d8}
+header.top div{max-width:1080px;margin:0 auto;padding:9px 16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+header.top a{color:#1c1c1c;text-decoration:none;font-weight:600;font-size:14px;padding:6px 12px;border-radius:99px;border:1px solid #d8d6ce}
+header.top a:hover{background:#f0efe9}.sp{flex:1}
+button{font:600 14px system-ui,sans-serif;padding:7px 13px;border:1px solid #c9c7bf;border-radius:8px;background:#fff;color:#1c1c1c;cursor:pointer}
+button:hover{background:#f0efe9}
+main{max-width:1080px;margin:0 auto;padding:22px 16px 80px}
+h1{font-size:28px;margin:6px 0 4px}.lead{margin:0 0 18px;color:#4a4a4a;font-size:16px}
+.hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:#fff;border:1px solid #e2e0d8;border-radius:16px;padding:16px}
+.hero img{height:150px;max-width:100%;object-fit:cover;border-radius:10px}
+.hero small{display:block;color:#666;font-size:14px}.hero strong{display:block;font-size:30px}
+.part{margin-top:38px;padding:14px 18px;border-radius:14px;color:#fff;scroll-margin-top:70px}
+.part h2{margin:0;font-size:21px}.part p{margin:3px 0 0;font-size:15px}
+.m1{background:#1f4e79}.m2{background:#5b3a82}.m3{background:#4d4d46}
+.stage{scroll-margin-top:70px}.stage>h3{margin:0 0 2px;font-size:19px}.stage>p{margin:0 0 12px;color:#555;font-size:15px}
+.down{display:flex;flex-direction:column;align-items:center;margin:8px 0;color:#77756c;font-size:14px;text-align:center}
+.down:after{content:"";border:9px solid transparent;border-top-color:#9b998f;border-bottom:0}
+.down span{padding:2px 0}.down:before{content:"";width:3px;height:16px;background:#9b998f}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.ways{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;align-items:start}
+.way{border:2px dashed #c3c1b7;border-radius:16px;padding:10px;display:grid;gap:10px}
+.way>b{font-size:15px}.way .four{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{display:flex;flex-direction:column;gap:6px;text-align:left;font-weight:400;padding:12px;border-radius:14px;border:1px solid #d8d6ce;background:#fff;min-width:0;width:100%}
+.card:hover{border-color:#2457d6;box-shadow:0 3px 12px #0001;background:#fff}
+.card.cur{border-color:#2457d6;box-shadow:0 0 0 3px #2457d655}
+.card .h{display:flex;gap:9px;align-items:flex-start}
+.card i{flex:none;font-style:normal;width:27px;height:27px;border-radius:50%;background:#1c1c1c;color:#fff;font:700 13px/27px system-ui,sans-serif;text-align:center}
+.card b{font-size:16px;line-height:1.3}.card .d{font-size:14px;color:#4a4a4a}
+.card code{font-size:12px;color:#777;overflow-wrap:anywhere}
+.card img{width:100%;height:110px;object-fit:contain;background:#f6f5f1;border-radius:8px}
+.card .res{font-weight:700;color:#1a6b35;font-size:14px}.card .warn{color:#a35400;font-size:13px}
+.card.start{background:#fff3e4;border-color:#e0a460}
+details{margin-top:26px}summary{cursor:pointer;font-weight:600;margin-bottom:10px}
+#panel{position:fixed;z-index:10;top:0;right:0;height:100%;width:min(760px,100%);background:#fff;box-shadow:-6px 0 28px #0003;display:none;flex-direction:column}
+#panel.open{display:flex}
+#panel header{padding:14px 16px 10px;border-bottom:1px solid #e2e0d8}
+#panel h2{margin:0;font-size:19px}#pdesc{margin:4px 0 10px;color:#555;font-size:14px}
+#tabs{display:flex;gap:6px;flex-wrap:wrap}#tabs button.on{background:#1c1c1c;color:#fff}
+#io,#scroll{flex:1;overflow:auto}#io{padding:4px 16px 30px}
+#io img{max-width:100%;height:auto;border:1px solid #e2e0d8;border-radius:8px}
+#io figure{margin:0 0 14px}figcaption{font-size:13px;color:#555}
+#io pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f5f1;padding:10px 12px;border-radius:8px;font-size:13px}
+.note{margin-top:12px;background:#fff6d9;padding:9px 12px;border-radius:8px;font-size:14px}
+#wrap{display:flex;align-items:flex-start;min-width:max-content;background:#f0f0f0;min-height:100%}
+#wrap pre{margin:0;padding:12px;font:13px/1.5 ui-monospace,Consolas,monospace}#nums{color:#888;text-align:right;user-select:none}
+@media(max-width:820px){.ways{grid-template-columns:1fr}h1{font-size:23px}.hero strong{font-size:24px}}
+</style></head><body>
+<header class="top"><div><a href="#top">Top</a><a href="#m1">Milestone 1</a><a href="#m2">Milestone 2</a><a href="#extra">Report and tests</a><span class="sp"></span>
+<button id="out" aria-label="Make smaller">A−</button><button id="in" aria-label="Make bigger">A+</button></div></header>
+<main id="top"></main>
+<aside id="panel" aria-label="File details"><header><h2 id="pname"></h2><p id="pdesc"></p><div id="tabs"><button id="tio" class="on">Input → output</button><button id="tco">Code</button><button id="prev">◀ Previous step</button><button id="next">Next step ▶</button><button id="copy">Copy code</button><button id="close">Close (Esc)</button></div></header>
+<div id="io"></div><div id="scroll" hidden><div id="wrap"><pre id="nums"></pre><pre id="code"></pre></div></div></aside>
+<script src="app.js?v=VERSION"></script>
+</body></html>

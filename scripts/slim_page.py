@@ -2,8 +2,9 @@
 
     python scripts/slim_page.py journey/CSE480_journey.html docs
 
-Splits the one big file into a small page (flowchart, shown at once), data.js (code, inputs and
-outputs, loaded afterwards) and app.js, and stores the pictures as WebP to make them smaller.
+Takes the code and the results out of the one big file and writes a small page (the design is in
+scripts/page/), data.js (code, inputs and outputs, loaded afterwards) and app.js. Pictures are
+stored as WebP to make them smaller.
 """
 import base64, hashlib, io, json, sys
 from pathlib import Path
@@ -35,25 +36,17 @@ for f in trace["files"].values():
         if "img" in item:
             item["img"] = shrink(item["img"])
 
-data = "const F=" + json.dumps(code, separators=(",", ":")) + ",T=" + json.dumps(trace, separators=(",", ":")) + ";"
-app = "const $=" + app
-version = hashlib.sha1((data + app).encode()).hexdigest()[:8]     # so browsers do not show an old copy
-loader = """<div id="loading" style="position:fixed;right:12px;top:12px;background:#fff;border:1px solid #ddd;border-radius:8px;padding:8px 12px;font-size:13px">Loading file details…</div>
-<script>
-(function(){
-  // show the whole flowchart straight away
-  var m=document.getElementById('map'),W=m.clientWidth,H=m.clientHeight,k=Math.min(W/1650,(H-60)/1720);
-  document.getElementById('view').setAttribute('transform','translate('+((W-1650*k)/2+70*k)+' '+((H-60-1720*k)/2+160*k)+') scale('+k+')');
-  function load(src,then){var s=document.createElement('script');s.src=src;s.onload=then;
-    s.onerror=function(){document.getElementById('loading').textContent='Could not load. Refresh the page.'};document.body.appendChild(s)}
-  requestAnimationFrame(function(){load('data.js?v=VERSION',function(){load('app.js?v=VERSION',function(){document.getElementById('loading').remove()})})});
-})();
-</script>""".replace("VERSION", version)
+data = "window.PAGE=" + json.dumps({"F": code, "T": trace}, separators=(",", ":")) + ";"
+page = Path(__file__).resolve().parent / "page"
+app = (page / "app.js").read_text(encoding="utf-8")
+template = (page / "template.html").read_text(encoding="utf-8")
+css = "\n".join(line for line in head.splitlines() if line.startswith(("pre ", "td.", "span.", "#code")))
+version = hashlib.sha1((data + app + template).encode()).hexdigest()[:8]   # so browsers do not show an old copy
 
 out.mkdir(parents=True, exist_ok=True)
 (out / "data.js").write_text(data, encoding="utf-8")
-(out / "app.js").write_text(app, encoding="utf-8")
-(out / "index.html").write_text(head + loader + tail, encoding="utf-8")
+(out / "app.js").write_text(app.replace("VERSION", version), encoding="utf-8")
+(out / "index.html").write_text(template.replace("/*CODE_CSS*/", css).replace("VERSION", version), encoding="utf-8")
 (out / ".nojekyll").touch()
 for n in ("index.html", "data.js", "app.js"):
     print(f"{n:11s} {(out / n).stat().st_size / 1024:8.0f} KB")
