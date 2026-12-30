@@ -96,7 +96,7 @@ function fill(){
  $('hero').innerHTML=`<img src="${T.photo}" alt="the photo being tested"><div><small>Your photo</small></div>`
   +(near?`<div><small>Milestone 1 (nearest neighbours) says</small><strong>${esc(near[1].trim())}</strong></div>`:'')
   +(net?`<div><small>Milestone 2 (best tuned network) says</small><strong>${esc(net[1])}</strong><small>${net[2]} sure</small></div>`:'')}
-const s=document.createElement('script');s.src='data.js?v=f2e5f402';
+const s=document.createElement('script');s.src='data.js?v=9074063d';
 s.onload=()=>{F=window.PAGE.F;T=window.PAGE.T;fill()};
 s.onerror=()=>{$('hero').textContent='Could not load. Refresh the page.'};document.body.appendChild(s);
 })();
